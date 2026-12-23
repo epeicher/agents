@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> The skills below have been moved to my other repo https://github.com/epeicher/wairehouse so this repo is archived
+
 # agents
 
 Personal skills and agent configurations for [Claude Code](https://claude.com/claude-code).
